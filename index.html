@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TimoTask | Task Manager</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="container">
+        <header class="header">
+            <h1><i class="fas fa-list-check"></i> TimoTask</h1>
+            <p>Master your daily productivity</p>
+        </header>
+
+        <section class="input-section">
+            <form id="todo-form">
+                <input type="text" id="task-input" placeholder="What needs to be done?" required autocomplete="off">
+                <button type="submit" class="btn-primary"><i class="fas fa-plus"></i> Add Task</button>
+            </form>
+        </section>
+
+        <section class="tasks-section">
+            <div class="tasks-header">
+                <h2>Your Tasks</h2>
+                <button id="clear-all" class="btn-danger"><i class="fas fa-trash-can"></i> Clear All</button>
+            </div>
+            <ul id="task-list">
+                <!-- JavaScript will "connect" the data here -->
+                <li class="empty-state">Connecting to backend...</li>
+            </ul>
+        </section>
+    </div>
+
+    <!-- Confirmation Modal -->
+    <div id="modal-overlay" class="hidden">
+        <div class="modal">
+            <h3>Clear All Tasks?</h3>
+            <p>This action cannot be undone. Are you sure you want to remove all your tasks?</p>
+            <div class="modal-footer">
+                <button id="cancel-clear" class="btn-secondary">Cancel</button>
+                <button id="confirm-clear" class="btn-danger">Yes, Clear All</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- The "Connection" Logic -->
+    <script src="assets/js/app.js"></script>
+</body>
+
+</html>
